@@ -22,6 +22,8 @@ Check out what I am working on in my [now.md](https://codeberg.org/deltatraced/d
 
 Feel free to contact me at mailto:lanhikarixx@gmail.com!
 
+I am also available in [libera](https://libera.chat/) IRC in the channel `##deltatraced`.
+
 I am open for work or collaboration if you are interested!
 
 ## Fun Stats
