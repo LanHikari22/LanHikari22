@@ -1,4 +1,4 @@
-NOTE Please find my new work in https://codeberg.org/lan22h. This profile is maintained for contributing to other projects on github and for my older works.
+NOTE I keep mirror and older repositories here. Please find more of my work more recent work in https://codeberg.org/lan22h.
 
 ## Hi!
 
